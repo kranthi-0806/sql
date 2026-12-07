@@ -1,0 +1,11 @@
+select * from customers;
+select * from orders;
+select * from products;
+select * from order_items;
+select first_name ,email from customers;
+select product_name,price from products;
+select order_id ,order_status from orders;
+SELECT customer_id,city from customers;
+SELECT product_name,stock_quantity from products;
+select first_name,last_name,registration_date from customers;
+SELECT order_id ,order_date from orders;
