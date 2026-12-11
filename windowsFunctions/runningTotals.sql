@@ -1,0 +1,3 @@
+SELECT product_id,price,sum(price) over( ORDER BY price ROWS BETWEEN UNBOUNDED PRECEDING and CURRENT ROW) as o from products;
+SELECT product_id,price,sum(price) over(PARTITION BY category ORDER BY price ROWS BETWEEN UNBOUNDED PRECEDING and CURRENT ROW) as o from products;
+SELECT order_id,order_date,count(*) over(order by order_date ,order_id rows BETWEEN UNBOUNDED PRECEDING and current row) from orders
